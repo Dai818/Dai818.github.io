@@ -14,6 +14,9 @@ const news = [
   {
     year: "2026",
     items: [
+      <>Three papers were accepted to <strong>AAAI 2027</strong>: <a href="https://arxiv.org/abs/2506.21545">Data Efficacy</a>, <a href="https://arxiv.org/abs/2608.05369">World-to-Wrist</a>, and GeoAtt-Stereo.</>,
+      <>One paper was accepted to <strong>NeurIPS 2026</strong>: <a href="https://arxiv.org/abs/2605.27367">SpatialBench</a>.</>,
+      <><a href="https://arxiv.org/abs/2611.33915">SEEK</a>, <a href="https://arxiv.org/abs/2611.17060">Ropedia Xperience 2</a>, <a href="https://arxiv.org/abs/2610.28354">S-Agent 2.0</a>, <a href="https://arxiv.org/abs/2610.26625">EgoXperience</a>, and <a href="https://arxiv.org/abs/2610.26549">Holi-World</a> released.</>,
       <><a href="https://arxiv.org/abs/2607.04438">ResearchStudio-Reel</a> and <a href="https://arxiv.org/abs/2607.04439">ResearchStudio-Idea</a> <GitHubStars repo="microsoft/ResearchStudio" href="https://github.com/microsoft/ResearchStudio" /> released.</>,
       <><a href="https://arxiv.org/abs/2606.20515">S-Agent</a> and <a href="https://arxiv.org/abs/2605.27367">SpatialBench</a> <GitHubStars repo="Ropedia/SpatialBench" href="https://github.com/Ropedia/SpatialBench" /> released.</>,
       <>One paper was accepted to <strong>ACL 2026</strong> Main Conference: <a href="https://aclanthology.org/2026.acl-long.1262/">Data Organization</a>.</>,
@@ -50,22 +53,63 @@ const publicationGroups = [
     title: "Embodied AI",
     papers: [
       {
+        title: "SEEK: Self-Evolution through Execution Knowledge for Agentic Robot Manipulation",
+        authors: <>Zeyang Guan, Qihao Zhao, Rui Gong, Zhang Haitian, <strong>Yalun Dai</strong>, Yangyu Huang, Lingao Xiao, Haozhe Du, Xuehui Yu, Ye Lu, Jianjun Gao, Ruoyu Wang, Haowen Bai, Hao Li, Scarlett Li, Kim-Hui Yap</>,
+        venue: "arXiv, 2026",
+        type: "preprint",
+        links: [["Paper", "https://arxiv.org/abs/2611.33915"], ["Project", "https://zeyangguan.github.io/SEEK-Agentic-Robot-Manipulation/"]],
+      },
+      {
+        title: "Ropedia Xperience 2: A Gold Standard for Scaling Physical AI Environments and Behaviors",
+        authors: <>Hao Li, Fangzhou Hong, Zhaoxi Chen, Hui En Pang, Kairui Hu, Mingze Sun, Runmao Yao, Xinhao Ji, Xiyuan Zheng, Xuanli Chen, <strong>Yalun Dai</strong>, Yap Kim Hui, Dingwen Zhang, Yuanyuan Gao, Ziang Cao, Cheng Huang Yean, Jackson Peng, Yichen Zhao, Rui Duan, Yaobo Liu, Zetong Wang, Ziwei Liu</>,
+        venue: "arXiv, 2026",
+        type: "preprint",
+        links: [["Paper", "https://arxiv.org/abs/2611.17060"], ["Project", "https://ropedia.com/xperience/2-research/"]],
+      },
+      {
+        title: "S-Agent 2.0: Spatial Reasoning with a General Coding Agent",
+        authors: <>Rui Gong*, Ruoyu Wang*, <strong>Yalun Dai</strong>*, Hao Li, Sidi Yang, Qihao Zhao, Hongyu Li, Zeyang Guan, Fangzhou Hong, Zhaoxi Chen, Kim-Hui Yap, Ziwei Liu</>,
+        venue: "arXiv, 2026",
+        type: "preprint",
+        links: [["Paper", "https://arxiv.org/abs/2610.28354"], ["Project", "https://ropedia.github.io/S-Agent-2.0/"]],
+      },
+      {
+        title: "EgoXperience: Learning World-Grounded Egocentric Representations from Human Experience",
+        authors: <>Xinhao Ji*, Hui En Pang*, Hao Li*, Kairui Hu, Jiner Wang, Mingze Sun, Ziang Cao, <strong>Yalun Dai</strong>, Thang Luu, Qin Ma, Hongyi Chen, Yukang Cao, Fangzhou Hong, Zhaoxi Chen, Ziwei Liu</>,
+        venue: "arXiv, 2026",
+        type: "preprint",
+        links: [["Paper", "https://arxiv.org/abs/2610.26625"], ["Project", "https://ropedia.github.io/EgoXperience/"]],
+      },
+      {
+        title: "Holi-World: Building Holistic World Intelligence from Human-Ego Experience",
+        authors: <>Hao Li*, Xiyuan Zheng*, Yuanyuan Gao*, <strong>Yalun Dai</strong>, Xinhao Ji, Xuan-Li Chen, Jing Zhao, Fangzhou Hong, Zhaoxi Chen, Ziwei Liu</>,
+        venue: "arXiv, 2026",
+        type: "preprint",
+        links: [["Paper", "https://arxiv.org/abs/2610.26549"], ["Project", "https://ropedia.github.io/holi-world/"]],
+      },
+      {
+        title: "GeoAtt-Stereo: Bringing Geometry Foundation Model Priors into the Cross-View Module for Stereo Matching",
+        venue: <><strong>AAAI 2027</strong> · Manuscript forthcoming</>,
+        links: [],
+      },
+      {
         title: "S-Agent: Spatial Tool-Use Elicits Reasoning for Spatial Intelligence",
         authors: <><strong>Yalun Dai</strong>, Hao Li, Shulin Tian, Runmao Yao, Yuhao Dong, Fangzhou Hong, Zhaoxi Chen, Fangfu Liu, Baoliang Tian, Dingwen Zhang, Tao Wang, Kim-Hui Yap, Ziwei Liu</>,
         venue: "arXiv, 2026",
+        type: "preprint",
         links: [["Project", "https://ropedia.github.io/S-Agent/"], ["Paper", "https://arxiv.org/abs/2606.20515"]],
       },
       {
         title: "World-to-Wrist: Task-Conditioned Future Wrist Modeling for Fine-Grained Robot Manipulation",
         authors: <>Yuhao Pan, Haosong Peng, Zhengshen Zhang, Zhengyang Yan, <strong>Yalun Dai</strong>, Fushuo Huo, Chujie Wang, Tianyu Qi, Xiucheng Wang, Nan Cheng, Wenchao&nbsp;Xu</>,
-        venue: "arXiv, 2026",
-        links: [["Paper", "https://arxiv.org/abs/2608.05369"]],
+        venue: <strong>AAAI 2027</strong>,
+        links: [["Paper", "https://arxiv.org/abs/2608.05369"], ["Project", "https://yyyyu120.github.io/W2-VLA/"]],
       },
       {
         title: "SpatialBench: Is Your Spatial Foundation Model an All-Round Player?",
         authors: <>Haosong Peng, Hao Li, Jiaqi Chen, Yuhao Pan, Runmao Yao, <strong>Yalun Dai</strong>, Fushuo Huo, Fangzhou Hong, Zhaoxi Chen, Haozhao Wang, Dingwen Zhang, Ziwei Liu, Wenchao&nbsp;Xu</>,
-        venue: "arXiv, 2026",
-        links: [["Paper", "https://arxiv.org/abs/2605.27367"]],
+        venue: <strong>NeurIPS 2026</strong>,
+        links: [["Paper", "https://arxiv.org/abs/2605.27367"], ["Project", "https://ropedia.github.io/SpatialBench/"]],
         stars: { repo: "Ropedia/SpatialBench", href: "https://github.com/Ropedia/SpatialBench" },
       },
       {
@@ -117,6 +161,7 @@ const publicationGroups = [
         title: "ResearchStudio-Reel: Automate the Last Mile of Research from Paper to Poster, Video, and Blog",
         authors: <>Lingao Xiao*, <strong>Yalun Dai</strong>*, Yangyu Huang*, Qihao Zhao, Wenshan Wu, Hugo He, Ruishuo Chen, Jin Jiang, Qianli Ma, Jiahuan Zhang, Xin Zhang, Ying Xin, Yang Ou, Yan Xia, Scarlett Li, Longbo Huang, Zhipeng Zhang, Yang He, Kim-Hui Yap, Yan Lu</>,
         venue: "arXiv, 2026",
+        type: "preprint",
         links: [["Paper", "https://arxiv.org/abs/2607.04438"]],
         stars: { repo: "microsoft/ResearchStudio", href: "https://github.com/microsoft/ResearchStudio" },
       },
@@ -124,6 +169,7 @@ const publicationGroups = [
         title: "ResearchStudio-Idea: An Evidence-Grounded Research-Ideation Skill Suite from ML Conference Outcomes",
         authors: <>Qihao Zhao, Yangyu Huang, <strong>Yalun Dai</strong>, Lingao Xiao, Jianjun Gao, Xin Zhang, Wenshan Wu, Scarlett Li, Yang He, Yan Lu, Kim-Hui Yap</>,
         venue: "arXiv, 2026",
+        type: "preprint",
         links: [["Paper", "https://arxiv.org/abs/2607.04439"]],
         stars: { repo: "microsoft/ResearchStudio", href: "https://github.com/microsoft/ResearchStudio" },
       },
@@ -136,7 +182,7 @@ const publicationGroups = [
       {
         title: "Data Efficacy for Language Model Training",
         authors: <><strong>Yalun Dai</strong>, Yangyu Huang, Xin Zhang, Wenshan Wu, Chong Li, Wenhui Lu, Shijie Cao, Li Dong, Scarlett Li</>,
-        venue: "arXiv, 2025",
+        venue: <strong>AAAI 2027</strong>,
         links: [["Paper", "https://arxiv.org/abs/2506.21545"], ["Code", "https://github.com/microsoft/data-efficacy"]],
       },
       {
@@ -175,21 +221,27 @@ const publicationGroups = [
 ];
 
 const publicationOrder = [
-  "S-Agent: Spatial Tool-Use Elicits Reasoning for Spatial Intelligence",
-  "Demystifying Data Organization for Enhanced LLM Training",
-  "ResearchStudio-Reel: Automate the Last Mile of Research from Paper to Poster, Video, and Blog",
-  "ResearchStudio-Idea: An Evidence-Grounded Research-Ideation Skill Suite from ML Conference Outcomes",
+  "Data Efficacy for Language Model Training",
   "World-to-Wrist: Task-Conditioned Future Wrist Modeling for Fine-Grained Robot Manipulation",
+  "GeoAtt-Stereo: Bringing Geometry Foundation Model Priors into the Cross-View Module for Stereo Matching",
   "SpatialBench: Is Your Spatial Foundation Model an All-Round Player?",
+  "Demystifying Data Organization for Enhanced LLM Training",
   "OmniVGGT: Omni-Modality Driven Visual Geometry Grounded Transformer",
   "From Spatial to Actions: Grounding Vision-Language-Action Model in Spatial Foundation Priors",
-  "Data Efficacy for Language Model Training",
   "Training-Free Dataset Pruning for Instance Segmentation",
   "LTRL: Boosting Long-tail Recognition via Reflective Learning",
   "LTGC: Long-tail Recognition via Leveraging LLMs-driven Generated Content",
   "GGRt: Towards Pose-free Generalizable 3D Gaussian Splatting in Real-time",
   "GP-NeRF: Generalized Perception NeRF for Context-Aware 3D Scene Understanding",
   "Boosting Low-Data Instance Segmentation by Unsupervised Pre-training with Saliency Prompt",
+  "SEEK: Self-Evolution through Execution Knowledge for Agentic Robot Manipulation",
+  "Ropedia Xperience 2: A Gold Standard for Scaling Physical AI Environments and Behaviors",
+  "S-Agent 2.0: Spatial Reasoning with a General Coding Agent",
+  "EgoXperience: Learning World-Grounded Egocentric Representations from Human Experience",
+  "Holi-World: Building Holistic World Intelligence from Human-Ego Experience",
+  "ResearchStudio-Reel: Automate the Last Mile of Research from Paper to Poster, Video, and Blog",
+  "ResearchStudio-Idea: An Evidence-Grounded Research-Ideation Skill Suite from ML Conference Outcomes",
+  "S-Agent: Spatial Tool-Use Elicits Reasoning for Spatial Intelligence",
   "CoSurfGS: Collaborative 3D Surface Gaussian Splatting with Distributed Learning for Large Scene Reconstruction",
   "Radiant: Large-scale 3D Gaussian Rendering based on Hierarchical Framework",
   "SPGC: Shape-Prior-Based Generated Content Data Augmentation for Remote Sensing Object Detection",
@@ -206,7 +258,8 @@ export default function Home() {
   const [activeFilter, setActiveFilter] = useState("All");
   const visiblePapers = activeFilter === "All" ? papers : papers.filter((paper) => paper.category === activeFilter);
   const publicationSections = [
-    { title: "Conference", papers: visiblePapers.filter((paper) => paper.type !== "journal") },
+    { title: "Conference", papers: visiblePapers.filter((paper) => paper.type === "conference") },
+    { title: "Preprints", papers: visiblePapers.filter((paper) => paper.type === "preprint") },
     { title: "Journal", papers: visiblePapers.filter((paper) => paper.type === "journal") },
   ].filter((section) => section.papers.length > 0);
 
@@ -223,7 +276,7 @@ export default function Home() {
               <h1>Yalun Dai</h1>
               <p>
                 I am a second-year PhD student at Nanyang Technological University (NTU Research Scholarship), supervised by <a href="https://www.ntu.edu.sg/research/faculty-directory/detail/Yap-Kim-Hui" target="_blank" rel="noreferrer">Prof. Kim-Hui Yap</a>.
-                I also collaborate on some research with <a href="https://liuziwei7.github.io/" target="_blank" rel="noreferrer">Prof. Ziwei Liu</a>.
+                I also collaborate closely with <a href="https://liuziwei7.github.io/" target="_blank" rel="noreferrer">Prof. Ziwei Liu</a>.
                 My research focuses on <strong>Data-centric AI</strong> and <strong>Embodied AI</strong>.
                 I interned at <strong>Microsoft Research</strong>, <strong>ByteDance</strong>, and <strong>A*STAR</strong>.
               </p>
@@ -273,7 +326,7 @@ export default function Home() {
                   <article className="publication" key={paper.title}>
                     <div className="publication-details">
                       <h4>{paper.title}</h4>
-                      <p className="authors">{paper.authors}</p>
+                      {paper.authors && <p className="authors">{paper.authors}</p>}
                       <p className="publication-meta">
                         <span className="venue">{paper.venue}</span>
                         <span className="paper-links">
