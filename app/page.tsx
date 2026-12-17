@@ -14,6 +14,7 @@ const news = [
   {
     year: "2026",
     items: [
+      <>Two papers were accepted to <strong>ICLR 2027</strong>: <a href="https://arxiv.org/abs/2610.26625">EgoXperience</a> and <a href="https://arxiv.org/abs/2610.26549">Holi-World</a>.</>,
       <>Three papers were accepted to <strong>AAAI 2027</strong>: <a href="https://arxiv.org/abs/2506.21545">Data Efficacy</a>, <a href="https://arxiv.org/abs/2608.05369">World-to-Wrist</a>, and GeoAtt-Stereo.</>,
       <>One paper was accepted to <strong>NeurIPS 2026</strong>: <a href="https://arxiv.org/abs/2605.27367">SpatialBench</a>.</>,
       <><a href="https://arxiv.org/abs/2611.33915">SEEK</a>, <a href="https://arxiv.org/abs/2611.17060">Ropedia Xperience 2</a>, <a href="https://arxiv.org/abs/2610.28354">S-Agent 2.0</a>, <a href="https://arxiv.org/abs/2610.26625">EgoXperience</a>, and <a href="https://arxiv.org/abs/2610.26549">Holi-World</a> released.</>,
@@ -76,15 +77,13 @@ const publicationGroups = [
       {
         title: "EgoXperience: Learning World-Grounded Egocentric Representations from Human Experience",
         authors: <>Xinhao Ji*, Hui En Pang*, Hao Li*, Kairui Hu, Jiner Wang, Mingze Sun, Ziang Cao, <strong>Yalun Dai</strong>, Thang Luu, Qin Ma, Hongyi Chen, Yukang Cao, Fangzhou Hong, Zhaoxi Chen, Ziwei Liu</>,
-        venue: "arXiv, 2026",
-        type: "preprint",
+        venue: <strong>ICLR 2027</strong>,
         links: [["Paper", "https://arxiv.org/abs/2610.26625"], ["Project", "https://ropedia.github.io/EgoXperience/"]],
       },
       {
         title: "Holi-World: Building Holistic World Intelligence from Human-Ego Experience",
         authors: <>Hao Li*, Xiyuan Zheng*, Yuanyuan Gao*, <strong>Yalun Dai</strong>, Xinhao Ji, Xuan-Li Chen, Jing Zhao, Fangzhou Hong, Zhaoxi Chen, Ziwei Liu</>,
-        venue: "arXiv, 2026",
-        type: "preprint",
+        venue: <strong>ICLR 2027</strong>,
         links: [["Paper", "https://arxiv.org/abs/2610.26549"], ["Project", "https://ropedia.github.io/holi-world/"]],
       },
       {
@@ -221,6 +220,8 @@ const publicationGroups = [
 ];
 
 const publicationOrder = [
+  "EgoXperience: Learning World-Grounded Egocentric Representations from Human Experience",
+  "Holi-World: Building Holistic World Intelligence from Human-Ego Experience",
   "Data Efficacy for Language Model Training",
   "World-to-Wrist: Task-Conditioned Future Wrist Modeling for Fine-Grained Robot Manipulation",
   "GeoAtt-Stereo: Bringing Geometry Foundation Model Priors into the Cross-View Module for Stereo Matching",
@@ -237,8 +238,6 @@ const publicationOrder = [
   "SEEK: Self-Evolution through Execution Knowledge for Agentic Robot Manipulation",
   "Ropedia Xperience 2: A Gold Standard for Scaling Physical AI Environments and Behaviors",
   "S-Agent 2.0: Spatial Reasoning with a General Coding Agent",
-  "EgoXperience: Learning World-Grounded Egocentric Representations from Human Experience",
-  "Holi-World: Building Holistic World Intelligence from Human-Ego Experience",
   "ResearchStudio-Reel: Automate the Last Mile of Research from Paper to Poster, Video, and Blog",
   "ResearchStudio-Idea: An Evidence-Grounded Research-Ideation Skill Suite from ML Conference Outcomes",
   "S-Agent: Spatial Tool-Use Elicits Reasoning for Spatial Intelligence",
